@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Klawfin - Learn More</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Model:wght@200..800&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "klawfin-bg": "#0B1120",       // ADAPTED: Deep Navy (was Off-White)
+                        "klawfin-navy": "#0B1120",     // Deep Navy
+                        "klawfin-charcoal": "#FFFFFF", // ADAPTED: White Text (was Dark Text)
+                        "klawfin-beige": "#D4C5A9",    // Luxury Accent
+                        "klawfin-blue": "#2563EB",     // Interaction Blue
+                        "gray-600": "#9CA3AF",         // Light Gray for dark mode
+                        "gray-500": "#6B7280",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    backgroundImage: {
+                        'mesh-gradient': 'radial-gradient(at 0% 0%, hsla(219,40%,35%,0.1) 0px, transparent 50%), radial-gradient(at 100% 0%, hsla(38,36%,74%,0.15) 0px, transparent 50%), radial-gradient(at 100% 100%, hsla(219,40%,35%,0.05) 0px, transparent 50%), radial-gradient(at 0% 100%, hsla(38,36%,74%,0.1) 0px, transparent 50%)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .navy-glass-panel {
+            background: rgba(11, 17, 32, 0.6);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .light-glass-panel {
+            /* ADAPTED for Dark Mode */
+            background: rgba(11, 17, 32, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes pulse-glow {
+
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.8;
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="bg-klawfin-bg text-white font-body antialiased selection:bg-klawfin-blue selection:text-white overflow-x-hidden">
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div
+            class="absolute top-[-20%] left-[-10%] w-[70%] h-[70%] bg-blue-900/20 rounded-full blur-[120px] opacity-40">
+        </div>
+        <div
+            class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-indigo-900/20 rounded-full blur-[100px] opacity-60">
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="fixed w-full z-50 transition-all duration-300 top-0 light-glass-panel">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a class="flex items-center gap-3 group" href="index.html">
+                    <!-- Using Logo Image instead of Icon for Consistency -->
+                    <img src="assets/klawfin-new-logo.png" alt="Klawfin" class="h-12 w-auto">
+                </a>
+                <div class="flex items-center gap-4">
+                    <a class="hidden md:flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-gray-300 hover:text-white transition-colors"
+                        href="index.html">
+                        <span class="material-symbols-outlined text-lg mr-1">arrow_back</span>
+                        Back to Home
+                    </a>
+                    <a class="flex items-center justify-center px-6 py-2.5 bg-klawfin-blue hover:bg-blue-600 transition-all rounded-lg text-sm font-bold text-white shadow-lg shadow-blue-900/20"
+                        href="index.html#enroll">
+                        Register for Early Access
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10 pt-40 pb-20">
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+            <div class="text-center max-w-4xl mx-auto mb-16">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-gray-300 text-xs font-bold uppercase tracking-wider mb-6">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-klawfin-blue opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-klawfin-blue"></span>
+                    </span>
+                    The Klawfin Philosophy
+                </div>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
+                    Intelligent Investing, <br />
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-200 to-white">Re-engineered.</span>
+                </h1>
+                <p class="text-xl text-gray-400 leading-relaxed max-w-2xl mx-auto">
+                    Move from the chaos of traditional angel investing to a structured, data-driven ecosystem designed
+                    to
+                    protect capital and maximize growth.
+                </p>
+            </div>
+
+            <div
+                class="navy-glass-panel rounded-3xl p-8 md:p-12 lg:p-16 relative overflow-hidden text-white shadow-2xl ring-1 ring-white/10">
+                <div
+                    class="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3 pointer-events-none">
+                </div>
+                <div
+                    class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-indigo-500/10 rounded-full blur-[80px] translate-y-1/3 -translate-x-1/3 pointer-events-none">
+                </div>
+                <div class="relative z-10 grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="flex flex-col gap-10">
+                        <div>
+                            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">The Investor-First Ecosystem</h2>
+                            <p class="text-gray-300 text-lg leading-relaxed border-l-2 border-klawfin-blue/50 pl-6">
+                                We've built a closed-loop system where every deal is vetted, structured, and actively
+                                managed. It's not just access; it's intelligent stewardship.
+                            </p>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="flex gap-5 items-start">
+                                <div
+                                    class="shrink-0 size-12 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-klawfin-blue">
+                                    <span class="material-symbols-outlined text-2xl">gavel</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-xl mb-1 text-white">Active Stewardship</h3>
+                                    <p class="text-sm text-gray-400 leading-relaxed">We don't just write checks. We take
+                                        board seats and actively guide portfolio companies to their next milestone.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-5 items-start">
+                                <div
+                                    class="shrink-0 size-12 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-klawfin-blue">
+                                    <span class="material-symbols-outlined text-2xl">psychology</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-xl mb-1 text-white">Strategic Intelligence</h3>
+                                    <p class="text-sm text-gray-400 leading-relaxed">Our proprietary AI analyzes market
+                                        signals and competitor data, replacing gut feeling with evidence.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative flex items-center justify-center py-10 lg:py-0">
+                        <div
+                            class="size-[340px] rounded-full border border-white/5 flex items-center justify-center absolute">
+                        </div>
+                        <div
+                            class="size-[260px] rounded-full border border-blue-500/20 flex items-center justify-center absolute animate-[spin_30s_linear_infinite]">
+                            <div
+                                class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 size-3 bg-klawfin-blue rounded-full shadow-[0_0_20px_rgba(37,99,235,0.8)]">
+                            </div>
+                        </div>
+                        <div
+                            class="relative z-10 text-center bg-gradient-to-b from-klawfin-navy to-slate-900 p-8 rounded-full border border-white/10 shadow-[0_0_50px_rgba(11,17,32,0.8)]">
+                            <span class="material-symbols-outlined text-6xl text-klawfin-blue">hub</span>
+                        </div>
+                        <div
+                            class="absolute right-0 lg:-right-8 top-10 bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/10 text-xs w-48 animate-float shadow-xl">
+                            <div
+                                class="flex items-center gap-2 mb-2 text-klawfin-beige font-bold uppercase tracking-wider">
+                                <span class="material-symbols-outlined text-sm">trending_down</span> Risk Margin
+                            </div>
+                            <div class="text-white">Optimized entry valuations reduce downside exposure by avg. 22%.
+                            </div>
+                        </div>
+                        <div class="absolute left-0 lg:-left-8 bottom-10 bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/10 text-xs w-52 animate-float shadow-xl"
+                            style="animation-delay: 2s;">
+                            <div class="flex items-center gap-2 mb-2 text-blue-400 font-bold uppercase tracking-wider">
+                                <span class="material-symbols-outlined text-sm">verified</span> Vetted Dealflow
+                            </div>
+                            <div class="text-white">Only top 1% of opportunities pass our AI + Human diligence filter.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+            <div class="flex flex-col md:flex-row gap-8 items-stretch">
+                <div class="w-full md:w-2/3 navy-glass-panel rounded-2xl p-8 md:p-12 relative overflow-hidden group">
+                    <div
+                        class="absolute top-0 right-0 p-32 bg-blue-500/5 rounded-full blur-[60px] pointer-events-none group-hover:bg-blue-500/10 transition-colors duration-700">
+                    </div>
+                    <div class="relative z-10 h-full flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="p-2 rounded-lg bg-white/10 text-klawfin-beige">
+                                    <span class="material-symbols-outlined text-2xl">shield_lock</span>
+                                </div>
+                                <span class="text-klawfin-beige font-bold tracking-wider text-sm uppercase">Unique
+                                    Fallback Mechanism</span>
+                            </div>
+                            <h3 class="text-3xl font-bold text-white mb-4">The 50-70% Safeguard</h3>
+                            <p class="text-gray-300 leading-relaxed text-lg max-w-xl">
+                                We structure deals with asset-backed collateral and IP liens. Even in a downside
+                                scenario,
+                                our model is designed to recover 50-70% of invested capital—a safety net unheard of in
+                                traditional VC.
+                            </p>
+                        </div>
+                        <div class="mt-12">
+                            <div class="flex justify-between text-sm font-medium text-gray-400 mb-2">
+                                <span>Traditional VC Recovery</span>
+                                <span class="text-klawfin-beige">Klawfin Safeguard</span>
+                            </div>
+                            <div
+                                class="w-full h-14 bg-white/5 rounded-lg relative overflow-hidden flex items-center px-4 border border-white/10">
+                                <div
+                                    class="absolute left-[10%] top-0 bottom-0 w-px bg-red-500/50 border-r border-dashed border-red-400/50">
+                                </div>
+                                <span class="absolute left-[11%] text-[10px] text-red-400 font-bold">~10%</span>
+                                <div
+                                    class="h-8 bg-gradient-to-r from-klawfin-blue/40 to-klawfin-blue rounded-md shadow-[0_0_20px_rgba(37,99,235,0.3)] w-[70%] flex items-center justify-end px-3">
+                                    <span class="text-white font-bold text-sm">70% Protected</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card adapted to Dark Theme -->
+                <div
+                    class="w-full md:w-1/3 bg-white/5 rounded-2xl p-8 border border-white/10 shadow-xl flex flex-col relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="size-12 rounded-xl bg-klawfin-blue flex items-center justify-center text-white mb-6 shadow-lg shadow-blue-500/20">
+                            <span class="material-symbols-outlined text-2xl">trending_flat</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Lower Risk Margins</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6">
+                            By negotiating preferential liquidity terms and valuation caps, we lower the effective risk
+                            margin of every deployed dollar.
+                        </p>
+                        <ul class="space-y-3 mt-auto">
+                            <li class="flex items-center gap-2 text-sm text-gray-300 font-medium">
+                                <span class="material-symbols-outlined text-klawfin-blue text-lg">check_circle</span>
+                                Liquidity Preference 1x+
+                            </li>
+                            <li class="flex items-center gap-2 text-sm text-gray-300 font-medium">
+                                <span class="material-symbols-outlined text-klawfin-blue text-lg">check_circle</span>
+                                Anti-dilution Provisions
+                            </li>
+                            <li class="flex items-center gap-2 text-sm text-gray-300 font-medium">
+                                <span class="material-symbols-outlined text-klawfin-blue text-lg">check_circle</span>
+                                Information Rights
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
+            <div class="navy-glass-panel rounded-3xl p-8 md:p-12 border border-white/10 shadow-sm">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-white">The Klawfin Difference</h2>
+                </div>
+                <div class="overflow-hidden rounded-xl border border-white/10 bg-white/5">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-white/5 border-b border-white/10">
+                                <th class="py-5 px-6 text-xs font-bold text-gray-400 uppercase tracking-wider w-1/3">
+                                    Feature</th>
+                                <th class="py-5 px-6 text-xs font-bold text-gray-500 uppercase tracking-wider w-1/3">
+                                    Traditional Angel Investing</th>
+                                <th
+                                    class="py-5 px-6 text-xs font-extrabold text-klawfin-blue uppercase tracking-wider w-1/3 bg-blue-900/10">
+                                    The Klawfin Model</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm">
+                            <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                                <td class="py-5 px-6 font-semibold text-gray-200">Capital Protection</td>
+                                <td class="py-5 px-6 text-gray-500">Near Zero</td>
+                                <td class="py-5 px-6 font-bold text-white bg-blue-900/10 border-l border-white/5">
+                                    50-70% Fallback</td>
+                            </tr>
+                            <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                                <td class="py-5 px-6 font-semibold text-gray-200">Due Diligence</td>
+                                <td class="py-5 px-6 text-gray-500">Manual, Limited</td>
+                                <td class="py-5 px-6 font-bold text-white bg-blue-900/10 border-l border-white/5">
+                                    AI + Expert Team</td>
+                            </tr>
+                            <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                                <td class="py-5 px-6 font-semibold text-gray-200">Portfolio Tracking</td>
+                                <td class="py-5 px-6 text-gray-500">Spreadsheets &amp; Email</td>
+                                <td class="py-5 px-6 font-bold text-white bg-blue-900/10 border-l border-white/5">
+                                    Real-time Dashboard</td>
+                            </tr>
+                            <tr class="hover:bg-white/5 transition-colors">
+                                <td class="py-5 px-6 font-semibold text-gray-200">Access</td>
+                                <td class="py-5 px-6 text-gray-500">Who you know</td>
+                                <td class="py-5 px-6 font-bold text-white bg-blue-900/10 border-l border-white/5">
+                                    Democratized &amp; Vetted</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" id="register">
+            <div class="navy-glass-panel rounded-3xl p-10 md:p-16 relative overflow-hidden border border-white/10">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-90"></div>
+                <div
+                    class="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-blue-500/10 rounded-full blur-[80px]">
+                </div>
+                <div class="relative z-10 flex flex-col items-center gap-6">
+                    <div
+                        class="size-16 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/20 mb-2">
+                        <span class="material-symbols-outlined text-3xl text-white">rocket_launch</span>
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-bold text-white tracking-tight">Ready to Invest Intelligently?
+                    </h2>
+                    <p class="text-gray-300 max-w-xl text-lg">
+                        Join the waitlist today. Secure your spot in the ecosystem that puts investors first and
+                        provides
+                        institutional-grade protection.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mt-6 w-full justify-center">
+                        <a href="index.html#enroll"
+                            class="h-14 px-10 bg-klawfin-blue hover:bg-blue-600 text-white font-bold rounded-xl shadow-lg transition-all transform hover:scale-105 flex items-center justify-center gap-2">
+                            Register for Early Access
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                        </a>
+                        <a class="h-14 px-10 border border-white/20 hover:bg-white/10 text-white font-semibold rounded-xl transition-all flex items-center justify-center"
+                            href="index.html">
+                            Back to Home
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Adapted to Dark Theme - Exact Match to Index -->
+    <footer class="bg-[#0B1120] pt-24 pb-16 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-12 pb-16 border-b border-white/10">
+                <div class="flex flex-col items-start max-w-sm">
+                    <div class="flex items-center gap-2 mb-6">
+                        <img src="assets/logo-light.png" alt="Klawfin" class="h-8 w-auto">
+                    </div>
+                    <p class="text-lg text-gray-400 leading-relaxed font-body">
+                        Intelligent, structured, and accessible startup investing for the modern era.
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-10">
+                    <a href="mailto:workinqury@klawfin.com"
+                        class="flex items-center gap-3 text-lg text-gray-400 hover:text-white transition-all hover:-translate-y-0.5">
+                        <span class="material-symbols-outlined text-2xl">mail</span>
+                        workinqury@klawfin.com
+                    </a>
+                    <a href="https://www.linkedin.com/company/klawfin" target="_blank"
+                        class="flex items-center gap-3 text-lg text-gray-400 hover:text-white transition-all hover:-translate-y-0.5">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"
+                            height="20">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-10 flex justify-center">
+                <p class="text-sm text-gray-500">© 2026 Klawfin Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

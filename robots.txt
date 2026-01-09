@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://klawfin.com/sitemap.xml
